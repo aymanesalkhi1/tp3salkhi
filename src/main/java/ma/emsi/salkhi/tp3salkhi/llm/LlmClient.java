@@ -25,7 +25,7 @@ public class LlmClient implements Serializable {
                 .build();
     }
 
-    public String envoyer(String villeOuPays) {
-        return this.guide.chat(villeOuPays);
+    public String envoyer(String villeOuPays, int nb) {
+        return this.guide.chat(villeOuPays, nb);
     }
 }
